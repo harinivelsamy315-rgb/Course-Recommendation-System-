@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Recommendation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎓 Course Recommendation System</h1>
+        <p>Find the Best Course Based on Your Interests</p>
+    </header>
+
+    <main>
+        <section class="recommendation-box">
+            <h2>Select Your Interest</h2>
+
+            <select id="interest">
+                <option value="">-- Choose an Interest --</option>
+                <option value="programming">Programming</option>
+                <option value="data-science">Data Science</option>
+                <option value="web-development">Web Development</option>
+                <option value="cyber-security">Cyber Security</option>
+                <option value="artificial-intelligence">Artificial Intelligence</option>
+            </select>
+
+            <br><br>
+
+            <button onclick="recommendCourse()">
+                Get Recommendation
+            </button>
+
+            <div id="result"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Course Recommendation System</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
